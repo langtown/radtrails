@@ -110,9 +110,4 @@ export const racers = [
     image: "/images/athletes/max.jpeg",
     bio: "Max has always enjoyed cycling as a favorite pastime. Growing up, he primarily rode road bikes with his dad and BMX with neighborhood friends. His favorite aspect of the sport is the opportunity to explore new places and experience different scenery. In 2024, he began racing Enduro, which has allowed him to meet incredible people, discover amazing trails, and challenge his skills.",
   },
-  {
-    name: "Patti Felker-Breiner",
-    image: "/images/athletes/patti-felker-breiner.jpg",
-    bio: "Coming Soon",
-  },
 ];
